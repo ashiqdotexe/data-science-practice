@@ -1,0 +1,3 @@
+pandas
+numpy
+ipykernel==6.30.1
